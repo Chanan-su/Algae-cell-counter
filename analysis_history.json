@@ -1,0 +1,23 @@
+[
+    {
+        "id": 5,
+        "date": "2025-09-29",
+        "file": "Sample_05.jpg",
+        "total_cells": 524,
+        "density_cells_ml": 845000
+    },
+    {
+        "id": 4,
+        "date": "2025-09-28",
+        "file": "Sample_04.jpg",
+        "total_cells": 490,
+        "density_cells_ml": 780000
+    },
+    {
+        "id": 3,
+        "date": "2025-09-27",
+        "file": "Sample_03.jpg",
+        "total_cells": 612,
+        "density_cells_ml": 910000
+    }
+]
